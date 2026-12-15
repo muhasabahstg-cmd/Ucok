@@ -1,0 +1,143 @@
+{
+  "title": "Pesan yang Tak Pernah Terbaca",
+  "aspectRatio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "defaultLighting": "sunset-warm",
+  "scenes": [
+    {
+      "id": 1,
+      "duration": 9.0,
+      "layout": "exterior-park",
+      "lighting": "morning-clear",
+      "cameraMotion": "slow-pan-up",
+      "narration": "Dulu setiap pagi berangkat sekolah, kami selalu menyempatkan mampir sebentar dan bertukar cerita ringan.",
+      "character": {
+        "name": "Raka",
+        "headColor": "#f4c79c",
+        "shirtColor": "#3b6998",
+        "pose": "stand-wave",
+        "expression": "curious"
+      },
+      "overlays": [
+        "PAGI",
+        "KENANGAN"
+      ]
+    },
+    {
+      "id": 2,
+      "duration": 9.5,
+      "layout": "interior-cafe",
+      "lighting": "sunset-warm",
+      "cameraMotion": "subtle-zoom-in",
+      "narration": "Sore hari di bangku favorit, senyummu dulu terasa seperti rumah tempat segala lelah pulang.",
+      "character": {
+        "name": "Raka",
+        "headColor": "#f4c79c",
+        "shirtColor": "#3b6998",
+        "pose": "stand-wave",
+        "expression": "curious"
+      },
+      "overlays": [
+        "SORE",
+        "HARAPAN"
+      ]
+    },
+    {
+      "id": 3,
+      "duration": 10.0,
+      "layout": "exterior-park",
+      "lighting": "sunset-warm",
+      "cameraMotion": "subtle-zoom-in",
+      "narration": "Sampai suatu sore aku duduk menunggu lebih lama, sambil meyakinkan diri kalau macet yang menahan langkahmu.",
+      "character": {
+        "name": "Raka",
+        "headColor": "#f4c79c",
+        "shirtColor": "#3b6998",
+        "pose": "look-window",
+        "expression": "alert"
+      },
+      "overlays": [
+        "MENUNGGU",
+        "SENJA"
+      ]
+    },
+    {
+      "id": 4,
+      "duration": 10.0,
+      "layout": "interior-window",
+      "lighting": "cool-moonbeam",
+      "cameraMotion": "slow-pan-up",
+      "narration": "Langit berubah gelap, lampu jalan menyala satu per satu, dan ruang obrolan itu tetap sunyi tanpa balasan.",
+      "character": {
+        "name": "Raka",
+        "headColor": "#f4c79c",
+        "shirtColor": "#3b6998",
+        "pose": "look-window",
+        "expression": "alert"
+      },
+      "overlays": [
+        "MALAM",
+        "SEPI"
+      ]
+    },
+    {
+      "id": 5,
+      "duration": 10.0,
+      "layout": "interior-room",
+      "lighting": "night-moon-lantern",
+      "cameraMotion": "subtle-zoom-in",
+      "narration": "Pesan terkirim rapi dengan centang yang tak pernah berubah, sementara pikiranku sibuk mengarang alasan demi membelamu.",
+      "character": {
+        "name": "Raka",
+        "headColor": "#f4c79c",
+        "shirtColor": "#3b6998",
+        "pose": "hug-shiver",
+        "expression": "alert"
+      },
+      "overlays": [
+        "UNREAD",
+        "LUKA"
+      ]
+    },
+    {
+      "id": 6,
+      "duration": 10.5,
+      "layout": "interior-room",
+      "lighting": "warm-lamp-shiver",
+      "cameraMotion": "shake-tension",
+      "narration": "Baru kusadari yang paling menyakitkan bukan kata putus, melainkan perlahan tersingkir tanpa pernah diberi tahu alasannya.",
+      "character": {
+        "name": "Raka",
+        "headColor": "#f4c79c",
+        "shirtColor": "#3b6998",
+        "pose": "hug-shiver",
+        "expression": "shocked"
+      },
+      "overlays": [
+        "PAHIT",
+        "TERLUKA"
+      ]
+    },
+    {
+      "id": 7,
+      "duration": 9.0,
+      "layout": "interior-window",
+      "lighting": "cool-moonbeam",
+      "cameraMotion": "slow-pan-up",
+      "narration": "Malam ini aku menarik napas panjang, menutup chat itu perlahan, dan belajar merelakan rasa yang tak lagi berbalas.",
+      "character": {
+        "name": "Raka",
+        "headColor": "#f4c79c",
+        "shirtColor": "#3b6998",
+        "pose": "hug-shiver",
+        "expression": "curious"
+      },
+      "overlays": [
+        "IKHLAS",
+        "SELESAI"
+      ]
+    }
+  ]
+}

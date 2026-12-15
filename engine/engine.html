@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flat 2D Story Engine</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    canvas {
+      max-width: 100vw;
+      max-height: 100vh;
+      aspect-ratio: 9 / 16;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="stage" width="1080" height="1920"></canvas>
+  <script type="module">
+    import { renderFrameAtTime } from "./frame.js";
+
+    const res = await fetch("../config/story.json");
+    const story = await res.json();
+    const canvas = document.getElementById("stage");
+    const totalDuration = story.scenes.reduce((acc, s) => acc + (Number(s.duration) || 5), 0);
+
+    window.__RENDER_READY__ = false;
+    window.renderAt = (seconds) => {
+      renderFrameAtTime(canvas, story, seconds);
+    };
+
+    renderFrameAtTime(canvas, story, 0);
+    window.__RENDER_READY__ = true;
+
+    if (!window.__HEADLESS_RENDER__) {
+      const start = performance.now();
+      function loop(now) {
+        const elapsed = ((now - start) / 1000) % totalDuration;
+        renderFrameAtTime(canvas, story, elapsed);
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    }
+  </script>
+</body>
+</html>
